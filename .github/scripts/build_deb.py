@@ -89,6 +89,18 @@ os.chmod(f"{PKG}/DEBIAN/postinst", 0o755)
 os.makedirs(f"{PKG}/usr/share/applications", exist_ok=True)
 shutil.copy2("io.github.yeager.linguaedit.desktop", f"{PKG}/usr/share/applications/")
 
+# Install the desktop file and every matching icon alias.
+subprocess.run(["sh", "scripts/install-desktop-assets.sh"],
+               env={**os.environ, "DESTDIR": os.path.abspath(PKG), "PREFIX": "/usr"}, check=True)
+
+# Install the desktop file and every matching icon alias.
+subprocess.run(["sh", "scripts/install-desktop-assets.sh"],
+               env={**os.environ, "DESTDIR": os.path.abspath(PKG), "PREFIX": "/usr"}, check=True)
+
+# Install the desktop file and every matching icon alias.
+subprocess.run(["sh", "scripts/install-desktop-assets.sh"],
+               env={**os.environ, "DESTDIR": os.path.abspath(PKG), "PREFIX": "/usr"}, check=True)
+
 # Build
 subprocess.run(
     ["dpkg-deb", "--root-owner-group", "--build", PKG, f"linguaedit_{VERSION}_all.deb"],
