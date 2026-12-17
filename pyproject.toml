@@ -55,5 +55,9 @@ linguaedit = ["translations/*.qm", "resources/*"]
 [tool.setuptools.data-files]
 "share/linguaedit/flags" = ["resources/flags/*.png", "resources/flags/LICENSE"]
 
+
+"share/icons/hicolor/scalable/apps" = ["data/icons/io.github.yeager.linguaedit.svg"]
+
+"share/applications" = ["data/io.github.yeager.linguaedit.desktop"]
 [tool.ruff.lint]
 select = ["E4", "E7", "E9", "F", "I"]
